@@ -1,0 +1,5 @@
+{
+  "name": "Smart Document Search Engine",
+  "description": "A TF-IDF based document search engine that allows users to upload PDF, Word, and TXT files and search through them using cosine similarity.",
+  "requestFramePermissions": []
+}
